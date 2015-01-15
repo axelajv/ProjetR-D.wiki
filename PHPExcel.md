@@ -1,3 +1,7 @@
+Nous avons utilisé la bibliothèque PHPExcel pour toutes les fonctionnalités d'Export du projet
+
+### Qu'est ce que PHPExcel ?
+
 PHPExcel est une bibliothèque pré-programmée permettant de générer un fichier Excel (.xslx) à l'aide de PHP.
 
 ###Téléchargement
