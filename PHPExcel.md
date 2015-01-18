@@ -1,4 +1,4 @@
-Nous avons utilisé la bibliothèque PHPExcel pour toutes les fonctionnalités d'Export du projet
+Nous avons utilisé la bibliothèque PHPExcel pour toutes les fonctionnalités d'export en fichier d'extension "csv".
 
 ### Qu'est ce que PHPExcel ?
 
