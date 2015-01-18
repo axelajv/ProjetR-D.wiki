@@ -5,7 +5,7 @@ Les technologie de développement utilisé sur cette application sont :
 
 Le Framework:
 
-* CodeIgniter
+* CodeIgniter [ Plus de détails](https://github.com/axelajv/ProjetR-D/wiki/CodeIgniter)
 
 Pour la base de données
 * MySQL
