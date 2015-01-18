@@ -1,10 +1,7 @@
-B. Codes sources
 
 1. SVEDI
 
 Ce dossier contient la version du site utilisant la base de données MySQL
-
-Wiki :
 
 2. SVEDI Xedix
 
