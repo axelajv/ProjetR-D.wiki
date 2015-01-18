@@ -3,9 +3,13 @@ Les technologie de développement utilisé sur cette application sont :
 * JavaScript/AJAX
 * HTML/CSS ( HTML 5 et CSS 2/3)
 
-Le Framework:
+Framework:
 
 * CodeIgniter [ Plus de détails](https://github.com/axelajv/ProjetR-D/wiki/CodeIgniter) (Version 2.1.4)
+
+Bibliothèque
+
+* PHPExcel 
 
 Pour la base de données
 * MySQL (version 5.5.24)
