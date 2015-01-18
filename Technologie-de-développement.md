@@ -9,7 +9,7 @@ Framework:
 
 Bibliothèque
 
-* PHPExcel 
+* PHPExcel [Plus de détails](https://github.com/axelajv/ProjetR-D/wiki/PHPExcel)
 
 Pour la base de données
 * MySQL (version 5.5.24)
