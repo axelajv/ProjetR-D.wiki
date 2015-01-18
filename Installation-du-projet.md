@@ -11,3 +11,5 @@ Pour une installation locale nous vous conseillons d'utiliser WAMP (disponible [
 * Créer sur MYSQL la base de données en la nommant : "svedi" et récupérer le fichier svedi.sql pour l'importer dans votre base.
 
 Vous pouvez désormais lancer le projet en local en saisissant l'adresses suivante "http://localhost/svedi/ControleurConnexion.php/"
+
+Avant toute installation du projet, merci de regarder l'organisation du dépôt GitHub
