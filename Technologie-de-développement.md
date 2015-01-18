@@ -1,12 +1,12 @@
 Les technologie de développement utilisé sur cette application sont : 
-* PHP
+* PHP ( version 5.4.3)
 * JavaScript/AJAX
-* HTML/CSS
+* HTML/CSS ( HTML 5 et CSS 2/3)
 
 Le Framework:
 
-* CodeIgniter [ Plus de détails](https://github.com/axelajv/ProjetR-D/wiki/CodeIgniter)
+* CodeIgniter [ Plus de détails](https://github.com/axelajv/ProjetR-D/wiki/CodeIgniter) (Version 2.1.4)
 
 Pour la base de données
-* MySQL
+* MySQL (version 5.5.24)
 * Xedix
