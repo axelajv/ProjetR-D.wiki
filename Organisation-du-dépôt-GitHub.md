@@ -13,4 +13,4 @@ Ce dossier contient le manuel utilisateur de l'application SVEDI, et le squelett
 
 ### Base de données MySQL
 
-ce dossier contient le script de la base de données MySQL permettant de créer l'ensemble de la structure de la base de données et le premier compte d'administrateur.
+Ce dossier contient le script de la base de données MySQL permettant de créer l'ensemble de la structure de la base de données et le premier compte d'administrateur.
