@@ -1,9 +1,9 @@
 
-## SVEDI
+### SVEDI
 
 Ce dossier contient la version du site utilisant la base de données MySQL
 
-### SVEDI Xedix
+### SVEDI_Xedix
 
 Ce  dossier contient la version du site utilisant la base de données Xedix
 
