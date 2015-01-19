@@ -1,12 +1,12 @@
 
-1. SVEDI
+## SVEDI
 
 Ce dossier contient la version du site utilisant la base de données MySQL
 
-2. SVEDI Xedix
+### SVEDI Xedix
 
 Ce  dossier contient la version du site utilisant la base de données Xedix
 
-3. Documentation
+### Documentation
 
-Ce dossier contient le manuel utilisateur de l'application SVEDI
+Ce dossier contient le manuel utilisateur de l'application SVEDI, et le squelette des fichiers d'import dont l'utilisateur peut avoir besoin.
