@@ -6,7 +6,7 @@ Nous vous conseillons si vous n'en posséder pas déjà une d'installer Ubuntu d
 
 ## Le téléchargement de Xedix
 
-L'archive XediX: 
+L'archive XediX:  http://dl.free.fr/h6qe7LV2M 
 
 Dans cet archive au format "rar" une archive au format "tar.bz" qui contient la solution Xedix et le fichier Install qui contient toute les instructions pour son installation.
 
