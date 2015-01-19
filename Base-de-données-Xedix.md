@@ -33,7 +33,7 @@ Vous pourrez trouver une documentation plus détaillée dans l'arborescence du d
 
 ## L'utilisation dans le cas de SVEDI
 
-Nous avons créer une petite base de test contenant seulement quelques éléments de la base utilisateurs. La base de données et le fichier DTD l'accompagnant se trouve dans le dossier SVEDI_Xedix/Base de données. Pour plus d'informations sur l'organisation du dépôt GitHub cliquer ici
+Nous avons créer une petite base de test contenant seulement quelques éléments de la base utilisateurs. La base de données et le fichier DTD l'accompagnant se trouve dans le dossier SVEDI_Xedix/Base de données. Pour plus d'informations sur l'organisation du dépôt GitHub cliquer [ici](https://github.com/axelajv/ProjetR-D/wiki/Organisation-du-d%C3%A9p%C3%B4t-GitHub)
 
 ## Astuce
 
